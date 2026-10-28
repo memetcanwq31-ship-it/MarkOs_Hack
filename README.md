@@ -1,4 +1,4 @@
-# 🛠️ MarkOs - İlk İşletim Sistemim
+# 🛠️ İlk Proje Alanim 
 
 # MarkOs Studio 
 
