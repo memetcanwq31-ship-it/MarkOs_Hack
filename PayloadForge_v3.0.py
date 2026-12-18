@@ -51,7 +51,7 @@ BANNER = r"""
 
 def banner():
     print(R + BR + BANNER + Style.RESET_ALL)
-    print(C + "  Version : 2.0  |  Mimar : MarkOs  |  Mod : {}".format(
+    print(C + "  Version : 3.0  |  Mimar : MarkOs  |  Mod : {}".format(
         datetime.now().strftime("%H:%M")))
     print(C + "  ─" * 32 + "\n" + Style.RESET_ALL)
 
